@@ -1,5 +1,8 @@
 {
-  "alerted": [],
+  "alerted": [
+    "Cinestar",
+    "Universal Cinemas Lahore"
+  ],
   "bad_streak": {
     "Cue Cinemas": 0,
     "Cinestar": 0,
